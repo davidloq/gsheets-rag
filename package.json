@@ -1,0 +1,8 @@
+{
+  "name": "sheets-chat",
+  "version": "1.0.0",
+  "description": "RAG Chat with AI Search",
+  "scripts": {
+    "dev": "echo 'Ready for development'"
+  }
+}
